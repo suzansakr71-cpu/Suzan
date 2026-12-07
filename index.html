@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لغه Css وتصميم صفحات الويب</title>
+<style>
+    body{
+        background-color: #EAF2F8;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #1c0448;
+        line-height: 1.9;
+    }
+    h1,h2,h3{
+        color: #1c0674;
+        text-align: center;
+        text-decoration: underline;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 30px;
+    }
+    p{
+        font-size: 18px;
+        color: #05084d;
+        text-align: center;
+        line-height: 1.9;
+    }
+    div{
+        background-color: rgb(223, 218, 229);
+        color: #b1bbc5;
+        padding: 20px;
+        margin: 20px;
+        border: 1px solid #098d0f;
+        text-align: center;
+    }
+    img{
+        width: 500px;
+        text-align: center;
+    }
+    ul{
+        text-align: center;
+    }
+    table{
+        border-collapse: collapse;
+        width: 100%;
+    }
+    th{
+        border: 1px solid #aea9b0;
+        padding: 8px;
+        text-align: center;
+        background-color: #c5cc2;
+        color: white;
+    }
+    td{
+        border: 1px solid #0bacec;
+        padding: 8px;
+        text-align: center;
+        background-color: rgb(237, 126, 126);
+        color: #07315b;
+    }
+    button{
+        background-color: #dfdee4;
+        color: rgb(26, 4, 85);
+        font-size: 16px;
+        padding: 10px;
+        margin: 10px;
+        text-align: center;
+    }
+    body.dark{background: #111;color: #fff;}
+</style>
+</head>
+<body>
+<div>
+<h1>عنوان البحث: لغه Css وتصميم صفحات الويب</h1>
+<p><strong>الاسم:</strong>سوزان عبدالمقصود محمد</p>
+<p><strong>الرقم الجامعي:</strong>2504359</p>
+<p><strong>الفرقة:</strong>الثانية</p>
+<button onclick="alert('اهلا بك في موقع التعلم الالكتروني')">اضغط هنا</button>
+<h2 id="demo">اهلا بك في موقع التعلم الالكتروني نورت</h2>
+<button onclick="changeText()">تغيير رسالة الترحيب</button>
+<button onclick="hidecontent()">إخفاء المحتوى</button>
+<button onclick="showcontent()">اظهار المحتوى</button>
+<button onclick="document.body.classList.toggle('dark')">وضع ليلي</button>
+</div>
+<hr>
+<div id="content">
+<h2>المقدمة</h2>
+<p>أصبحت المواقع الإلكترونية من أهم وسائل التواصل والحصول على المعلومات في العصر الحديث، إذ نستخدمها في التعليم والعمل والتسوق والترفيه. وكي يكون الموقع ناجحًا لا بد أن يتميز بتصميم جيد وألوان متناسقة وخطوط واضحة تساعد المستخدم على قراءة المحتوى بسهولة.
+
+ومن هنا تأتي أهمية لغة CSS التي تُستخدم في تصميم صفحات الويب والتحكم في شكلها ومظهرها، فهي تساعد على تغيير ألوان النصوص والخلفيات واختيار أنواع الخطوط وأحجامها وتحديد المسافات بين العناصر، إضافة إلى تنظيم شكل الصفحة بما يتناسب مع أجهزة الكمبيوتر والهواتف المحمولة.</p>
+<img src="photo.JPEG.jpeg" alt="صور توضيحية لمنصات التعلم الإلكتروني" width="500">
+<h2>عرض الموضوع</h2>
+<p>1. ما هي CSS؟
+
+CSS اختصار لعبارة Cascading Style Sheets وتعني «أوراق الأنماط المتتالية». وهي لغة تنسيق تُستخدم للتحكم في المظهر الخارجي لصفحات الويب، بينما تُستخدم HTML لإنشاء هيكل الصفحة وإضافة المحتوى مثل العناوين والفقرات والصور.
+
+تعتمد CSS على كتابة قواعد تتكون من ثلاثة أجزاء: المحدد (Selector) وهو العنصر المراد تنسيقه، والخاصية (Property) وهي الجزء المراد تغييره مثل اللون أو حجم الخط، والقيمة (Value) وهي الشكل المطلوب. مثال:
+
+h1 {
+    color: blue;
+    font-size: 30px;
+}
+
+فالمحدد h1 يستهدف العناوين الرئيسية، والخاصية color مسؤولة عن لون النص، والقيمة blue تجعل لون العنوان أزرق، والخاصية font-size مسؤولة عن حجم الخط، والقيمة 30px تعني 30 بكسل.</p>
+</div>
+<div>
+<h2>أمثلة على منصات التعلم الإلكتروني</h2>
+<table border="2">
+<tr>
+<th>المنصة</th>
+<th>الدولة</th>
+<th>ابرز ما تقدمه</th>
+</tr>
+<tr>
+<td>مدرسة</td>
+<td>الامارات العربية المتحدة</td>
+<td>تعليمية بالفيديو وتمرينات في مواد دراسية متنوعة</td>
+</tr>
+<tr>
+<td>مدرستي</td>
+<td>المملكة العربية السعودية</td>
+<td>الكترونية لدعم المناهج وعمليات التعليم والتعلم</td>
+</tr>
+<tr>
+<td>نفهم</td>
+<td>الكويت</td>
+<td>فيديوهات ومذكرات مبسطة للمراحل التعليمية المختلفة</td>
+</tr>
+<tr>
+<td>نفهم</td>
+<td>مصر</td>
+<td>بالعربية والانجليزية وتدريبات للاختبارات الوطنية</td>
+</tr>
+</table>
+</div>
+<button onclick="showRefs()">إظهار المراجع</button>
+<button onclick="hideRefs()">إخفاء المراجع</button>
+<div id="refs">
+<h3>المراجع</h3>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS">MDN Web Docs, "What is CSS?" — [1]</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics">MDN Web Docs, "CSS styling basics" — [2]</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Styling_the_content">MDN Web Docs, "Styling the content" — [3]</a></li>
+<li><a href="https://www.w3schools.com/css">W3Schools, "CSS Tutorial" — [4]</a></li>
+</ul>
+</div>
+<script>
+alert("اهلا وسهلا بك")
+function welcome(){alert('اهلا بك في موقعي')}
+function changeText(){
+    let msg = document.getElementById('msg');
+    msg.innerHTML = 'شكرا لزيارتك انورت المنصة';
+    msg.style.color = '#1A7A6D';
+}
+function hidecontent(){
+    let content = document.getElementById('content')
+    content.style.display = 'none';
+}
+function showcontent(){
+    let content = document.getElementById('content')
+    content.style.display = 'block';
+}
+function hideRefs(){
+    let refs = document.getElementById('refs')
+    refs.style.display = 'none';
+}
+function showRefs(){
+    let refs = document.getElementById('refs')
+    refs.style.display = 'block';
+}
+function changeText() {
+document.getElementById("demo").innerHTML = "مرحبا بكم في موقعي";
+document.getElementById("demo").style.color = "red";
+}
+</script>
+</body>
+  </html>
